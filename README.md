@@ -1,7 +1,9 @@
-<h1 align="center">Mounesh S</h1>
+<p align="center">
+  <a href="https://mounesh-s.github.io"><img src="assets/hero-banner.svg" alt="Mounesh S, Full-Stack &amp; AI Engineer at CasaRetail AI" width="100%" /></a>
+</p>
 
 <p align="center">
-  <b>Full-Stack &amp; AI Engineer</b> · Software Engineer at CasaRetail AI · Salem, India
+  <a href="https://mounesh-s.github.io"><img src="https://img.shields.io/badge/View_my_3D_portfolio-mounesh--s.github.io-8B5CF6?style=for-the-badge&logo=threedotjs&logoColor=white" alt="View my 3D portfolio at mounesh-s.github.io" /></a>
 </p>
 
 <p align="center">

@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-labelledby="t d">
+  <title id="t">Mounesh S, Full-Stack and AI Engineer</title>
+  <desc id="d">Animated banner: name, typing title, and a rotating wireframe globe with an orbiting dot.</desc>
+  <defs>
+    <linearGradient id="grad" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset=".5" stop-color="#8b5cf6"/>
+      <stop offset="1" stop-color="#f472b6"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="-1 0;1 0;-1 0" dur="10s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="gradStatic" x1="0" x2="1">
+      <stop offset="0" stop-color="#22d3ee"/><stop offset=".5" stop-color="#8b5cf6"/><stop offset="1" stop-color="#f472b6"/>
+    </linearGradient>
+    <radialGradient id="glowV" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#8b5cf6" stop-opacity=".55"/><stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/></radialGradient>
+    <radialGradient id="glowC" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#22d3ee" stop-opacity=".35"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></radialGradient>
+    <clipPath id="card"><rect width="1200" height="320" rx="24"/></clipPath>
+    <clipPath id="typing"><rect x="64" y="182" height="44" width="0">
+      <animate attributeName="width" values="0;560;560;0" keyTimes="0;.35;.85;1" dur="7s" repeatCount="indefinite" calcMode="spline" keySplines=".4 0 .2 1;0 0 1 1;.4 0 .2 1"/>
+    </rect></clipPath>
+    <style>
+      .name { font: 700 76px 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; letter-spacing: -2.5px; }
+      .role { font: 600 34px 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #22d3ee; }
+      .sub  { font: 400 19px 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #a0a6c6; }
+      .mono { font: 500 14px ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace; fill: #a0a6c6; letter-spacing: .5px; }
+      .star { fill: #e7e9f5; animation: tw 3.2s ease-in-out infinite; }
+      .s2 { animation-delay: -1.1s; } .s3 { animation-delay: -2.2s; }
+      @keyframes tw { 0%,100% { opacity: .15; } 50% { opacity: .9; } }
+      .rise { animation: rise 1.2s cubic-bezier(.22,1,.36,1) both; }
+      .r2 { animation-delay: .15s; } .r3 { animation-delay: .3s; } .r4 { animation-delay: .45s; }
+      @keyframes rise { from { opacity: 0; transform: translateY(14px); } }
+      .spin { transform-origin: 930px 160px; animation: spin 40s linear infinite; }
+      @keyframes spin { to { transform: rotate(360deg); } }
+      .dot { animation: ping 2.2s infinite; transform-origin: 77px 76px; }
+      @keyframes ping { 0% { opacity: 1; } 70% { opacity: .35; } 100% { opacity: 1; } }
+      @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+    </style>
+  </defs>
+
+  <g clip-path="url(#card)">
+    <rect width="1200" height="320" fill="#05060f"/>
+    <circle cx="930" cy="160" r="230" fill="url(#glowV)"/>
+    <circle cx="160" cy="300" r="260" fill="url(#glowC)"/>
+    <!-- grid floor -->
+    <g stroke="#8b5cf6" stroke-opacity=".12">
+      <path d="M0 290H1200M0 270H1200M0 305H1200"/>
+      <path d="M600 250L200 320M600 250L400 320M600 250L600 320M600 250L800 320M600 250L1000 320M600 250L0 320M600 250L1200 320"/>
+    </g>
+    <!-- stars -->
+    <g>
+      <circle class="star" cx="560" cy="40" r="1.4"/><circle class="star s2" cx="640" cy="90" r="1"/><circle class="star s3" cx="720" cy="30" r="1.6"/>
+      <circle class="star s2" cx="1150" cy="60" r="1.3"/><circle class="star" cx="1110" cy="250" r="1"/><circle class="star s3" cx="760" cy="270" r="1.2"/>
+      <circle class="star s3" cx="500" cy="120" r="1"/><circle class="star" cx="1060" cy="30" r="1"/><circle class="star s2" cx="690" cy="200" r="1.4"/>
+      <circle class="star s2" cx="40" cy="40" r="1.1"/><circle class="star s3" cx="420" cy="40" r="1.2"/><circle class="star" cx="1180" cy="150" r="1.2"/>
+    </g>
+
+    <!-- 3D wireframe globe: meridians breathe (rx animates) so the sphere appears to rotate -->
+    <g fill="none" stroke-width="1.4">
+      <circle cx="930" cy="160" r="96" stroke="url(#gradStatic)" stroke-opacity=".9"/>
+      <ellipse cx="930" cy="160" rx="96" ry="30" stroke="#8b5cf6" stroke-opacity=".55"/>
+      <ellipse cx="930" cy="115" rx="84" ry="24" stroke="#8b5cf6" stroke-opacity=".35"/>
+      <ellipse cx="930" cy="205" rx="84" ry="24" stroke="#8b5cf6" stroke-opacity=".35"/>
+      <ellipse cx="930" cy="160" ry="96" rx="96" stroke="#22d3ee" stroke-opacity=".75"><animate attributeName="rx" values="96;0;96" dur="6s" repeatCount="indefinite"/></ellipse>
+      <ellipse cx="930" cy="160" ry="96" rx="48" stroke="#22d3ee" stroke-opacity=".55"><animate attributeName="rx" values="48;96;0;48" keyTimes="0;.25;.75;1" dur="6s" repeatCount="indefinite"/></ellipse>
+      <ellipse cx="930" cy="160" ry="96" rx="0" stroke="#f472b6" stroke-opacity=".55"><animate attributeName="rx" values="0;96;0" dur="6s" begin="-1.5s" repeatCount="indefinite"/></ellipse>
+      <!-- orbit rings -->
+      <g class="spin">
+        <ellipse cx="930" cy="160" rx="170" ry="44" stroke="#22d3ee" stroke-opacity=".6" transform="rotate(-14 930 160)"/>
+        <ellipse cx="930" cy="160" rx="205" ry="64" stroke="#f472b6" stroke-opacity=".35" transform="rotate(18 930 160)"/>
+      </g>
+    </g>
+    <circle r="7" fill="#22d3ee"><animateMotion dur="7s" repeatCount="indefinite" path="M760 160a170 44 0 1 0 340 0a170 44 0 1 0-340 0" rotate="0"/></circle>
+    <circle r="14" fill="#22d3ee" opacity=".25"><animateMotion dur="7s" repeatCount="indefinite" path="M760 160a170 44 0 1 0 340 0a170 44 0 1 0-340 0"/></circle>
+    <circle r="5" fill="#f472b6"><animateMotion dur="11s" begin="-4s" repeatCount="indefinite" path="M725 160a205 64 0 1 1 410 0a205 64 0 1 1-410 0"/></circle>
+    <circle cx="930" cy="160" r="10" fill="#fff" opacity=".85"><animate attributeName="r" values="8;12;8" dur="2.4s" repeatCount="indefinite"/></circle>
+
+    <!-- text -->
+    <g class="rise">
+      <rect x="64" y="60" width="356" height="32" rx="16" fill="#0e1124" stroke="#a0aaff" stroke-opacity=".18"/>
+      <circle class="dot" cx="83" cy="76" r="5" fill="#34d399"/>
+      <text class="mono" x="98" y="81">Software Engineer · CasaRetail AI</text>
+    </g>
+    <text class="name rise r2" x="62" y="168" fill="url(#grad)">Mounesh S</text>
+    <g clip-path="url(#typing)"><text class="role" x="64" y="216">Full-Stack &amp; AI Engineer</text></g>
+    <text class="sub rise r4" x="64" y="262">Backend platforms  ·  Data pipelines  ·  LLM features  ·  Salem, India</text>
+  </g>
+  <rect x=".5" y=".5" width="1199" height="319" rx="24" fill="none" stroke="#a0aaff" stroke-opacity=".16"/>
+</svg>
