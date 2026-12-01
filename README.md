@@ -30,7 +30,7 @@ I build backend platforms, data pipelines and LLM features for retail software. 
 
 - Wrote configuration-driven Python ETL pipelines for a **200,904-bill** historical import into PostgreSQL and ClickHouse.
 - Built FastAPI and Express REST APIs with role-based access, and moved API audit logs from Elasticsearch to ClickHouse.
-- Built the Subscription Management System (React, Express, PostgreSQL) with automated renewals and Zoho Books sync.
+- Resolved 4 classes of production incidents: driver compatibility, ClickHouse parsing, Kafka offsets and Redis timeouts.
 
 ## Featured work
 
@@ -38,7 +38,7 @@ I build backend platforms, data pipelines and LLM features for retail software. 
 |---|---|
 | [**Rollback Drill**](https://github.com/Mounesh-S/rollback-drill)<br/>[Live demo ↗](https://rollback-drill-ebon.vercel.app) | A 75-second on-call drill that is also a live Flagsmith A/B test, with a pre-registered plan and 1,100+ tests. Built for the Toggle Wars hackathon, Track 01.<br/><sub>TypeScript, React, Flagsmith</sub> |
 | **Maestro**<br/><sub>Personal · not public yet</sub> | A command-line tool that routes coding tasks across Claude, Codex and Gemini agents. Heuristic routing lets clear tasks skip a 20,000–28,000-token LLM call.<br/><sub>Python, tmux, Claude Code, Codex CLI</sub> |
-| **AI Analytics Assistant**<br/><sub>CasaRetail AI · team project</sub> | My part: a service that ranks each user's urgent work into a daily brief, tuned with DSPy and scored by an LLM judge.<br/><sub>Python, DSPy, Flask, Celery, Redis</sub> |
+| **Subscription Management System**<br/><sub>CasaRetail AI · built end to end</sub> | Manages plans, pricing, renewals and invoices for retail tenants: 5 billing modules, scheduled auto-renewals, and customer and invoice sync with Zoho Books over OAuth 2.0.<br/><sub>React, Node.js, Express, PostgreSQL, Material UI</sub> |
 | [**Typed-Input Anomaly Detection**](https://github.com/Mounesh-S/Advanced_Keylogger-with-ML-model)<br/><sub>Academic · team of 4</sub> | Flags anomalous typed input with a One-Class SVM and encrypts its logs. Presented at ICETER '24.<br/><sub>Python, scikit-learn</sub> |
 
 ## Tech stack
